@@ -37,7 +37,7 @@ class AlvaroLozano:
       <img src="https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white" />
       <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" />
     </td>
-    <td><a href="https://github.com/ErickinSegura/AREL.git"><img src="https://img.shields.io/badge/-REPO-black?style=for-the-badge&logo=github" /></a></td>
+    <td><a href="[https://github.com/ErickinSegura/AREL.git](https://github.com/AlvaroCheese/AREL.git)"><img src="https://img.shields.io/badge/-REPO-black?style=for-the-badge&logo=github" /></a></td>
   </tr>
   <tr>
     <td><b>JurAid</b></td>
@@ -47,7 +47,7 @@ class AlvaroLozano:
       <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
       <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
     </td>
-    <td><a href="https://github.com/ErickinSegura/SECAL-SACV.git"><img src="https://img.shields.io/badge/-REPO-black?style=for-the-badge&logo=github" /></a></td>
+    <td><a href="[https://github.com/ErickinSegura/SECAL-SACV.git](https://github.com/AlvaroCheese/SECAL-SACV.git)"><img src="https://img.shields.io/badge/-REPO-black?style=for-the-badge&logo=github" /></a></td>
   </tr>
   <tr>
     <td><b>Cobots + ROS + IoT</b></td>
